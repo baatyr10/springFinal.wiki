@@ -1,6 +1,6 @@
 # Welcome to the Java Spring-boot project!
 <br>
-**To-do list scheduler REST API.**
+To-do list scheduler REST API.
 <br>
 Ala-too university
 <br>
