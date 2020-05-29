@@ -1,8 +1,8 @@
-# Welcome to the springFinal wiki!# 
+# Welcome to the springFinal wiki!
 <br>
-To-do list scheduler REST API.
+## To-do list scheduler REST API.
 <br>
-Ala-too university
+### Ala-too university
 <br>
-CS 204: Back-end Development with Spring Framework
+####CS 204: Back-end Development with Spring Framework
 © Baatyr Birnazarov COM-18
